@@ -1,0 +1,6 @@
+{
+  "name": "Hisaro",
+  "description": "Every Taka Holds a Story. A modern, personal Income & Expense Tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
